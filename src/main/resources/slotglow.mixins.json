@@ -3,7 +3,7 @@
 	"package": "net.euruseve.slotglow.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"AbstractContainerScreenMixin"
+		"SlotWidgetMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

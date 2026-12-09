@@ -134,8 +134,7 @@ public class ColorSection extends AbstractWidget {
     }
 
     @Override
-    protected void extractWidgetRenderState(GuiGraphicsExtractor graphics,
-                                            int mouseX, int mouseY, float partialTick) {
+    protected void extractWidgetRenderState(GuiGraphicsExtractor graphics) {
         // "Color" label
         graphics.text(Minecraft.getInstance().font, "Color",
                 getX(), getY(),

@@ -114,13 +114,12 @@ public class ConfigScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics,
-                                   int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
         graphics.fill(0, 0, this.width, this.height, BG_COLOR);
         graphics.fill(panelX + PAD, dividerY,
                 panelX + PANEL_W - PAD, dividerY + 1,
                 DIVIDER_COLOR);
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+        super.extractRenderState(graphics);
     }
 
     @Override

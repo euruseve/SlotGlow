@@ -20,8 +20,7 @@ public class HeaderWidget extends AbstractWidget {
     }
 
     @Override
-    protected void extractWidgetRenderState(GuiGraphicsExtractor graphics,
-                                            int mouseX, int mouseY, float partialTick) {
+    protected void extractWidgetRenderState(GuiGraphicsExtractor graphics) {
         int totalTextH = 9 + 3 + 9;
         int titleY     = getY() + (getHeight() - totalTextH) / 2;
 
